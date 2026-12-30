@@ -32,7 +32,8 @@ class MyApp extends StatelessWidget {
       title: 'E-Commerce',
       theme: AppTheme.light,
       //refactor 
-      home:ProfileView(),
+      home: ProductsView(),
+      //isLoggedIn ? const ProductsView() : const LoginView(),
       //CartView(),
       // ProductSearchView(),
     //  isLoggedIn ? const ProductsView() : const LoginView(),
